@@ -11,32 +11,70 @@ To create orthographic view of given 3D model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
+1 Start a new design by opening New Design in Fusion 360. 
 
-### STEP-1:
-Open Fusion 360 and select file and click new file
 
-### STEP-2:
-Select sketch option and choose create sketch
+![image](
 
-### STEP-3: 
-1. Create the sketch using circle, line, trim operations as shown in figure
-2. Apply finish sketch 
 
-### STEP-4:
- Use the extrude option to convert the 2D to 3D.
+2 Go to Document Settings and check that the units are mm. Set them as the default. 
+3 Choose the Top (XY) plane and click Create Sketch. 4 Draw the outer plate outline from the top view: a rounded slot
+shape about 120 mm long and 76 mm wide, with R12 corners at both ends. 
+5 Draw the two small lugs at the top and bottom of the centre with R10. Draw a circle of Ø10 in each lug. 
+6 Draw four circles of Ø10 near the plate corners. 
 
-### STEP-5:
-Switch to drawing mode from design mode 
-          
-### STEP-6:
-1. Select the base view and position the model to project from base view 
-2. Select the projected view to generate orthographic projections
 
-## INPUT
-![image](https://user-images.githubusercontent.com/113594316/199408705-ed302b2a-90c3-41c0-9cc4-791a93366e2a.png)
+![image](
+
+
+7 Use Sketch Dimension (D) to fix their positions from the drawing. Select Finish Sketch. 
+
+
+![image](
+
+
+8 Choose Create → Extrude, select the plate profile and enter 15 mm. 
+
+
+![image](
+
+
+9 Choose the Front (XZ) plane and sketch the tapered side profile. Make the base 120 mm wide at an angle of 120°, with a total height of 85 mm. Select Finish Sketch.
+
+
+![image](
+
+
+10 Choose Create → Extrude, select the profile, set the direction to Symmetric and enter the width of about 76 mm. Set the operation to Join. 
+
+
+![image](
+
+
+11 On the top face, draw a circle of Ø55 at the centre and extrude it up to the 85 mm height. 
+12 For the centre hole, sketch concentric circles of Ø46, Ø40, Ø20 and Ø10 on the top face. Use Extrude → Cut for the 15 mm recess, then the Ø20 counterbore, then the Ø10 through hole. 13 Sketch a 110 mm wide pocket on the bottom face and Extrude → Cut it 30 mm deep. Cut a shallow 3 mm recess below it. 
+14 Use Create → Hole to make the 2 × Ø12 blind holes, placed 100 mm apart along the centreline.
+
+
+![image](
+
+
+15 Sketch the thin rib lines on the boss and extrude them about 5 mm. 
+16 Apply the Fillet (F) feature from the Modify panel to all the marked edges with a radius of 2 mm (R2). 
+
+
+![image](
+
+
+17 Finally, enter the Drawing workspace 
 
 ## OUTPUT
 
+
+![image](
+
+
+![image](
 
 ## RESULT:
 Thus, the given 3D model is converted into orthographic view.
