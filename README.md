@@ -14,7 +14,7 @@ To create orthographic view of given 3D model
 1 Start a new design by opening New Design in Fusion 360. 
 
 
-![image](
+![image](https://github.com/kamaliniaccess08/EX-No.5.1.-DESIGN-THE-3D-MODEL-AS-PROVIDED-AND-CONVERT-TO-ORTHOGRAPHIC-VIEW/blob/074af0660f21f440cf5338c30d9ceae2a641f267/Screenshot%202026-12-08%20072329.png)
 
 
 2 Go to Document Settings and check that the units are mm. Set them as the default. 
@@ -24,31 +24,32 @@ shape about 120 mm long and 76 mm wide, with R12 corners at both ends.
 6 Draw four circles of Ø10 near the plate corners. 
 
 
-![image](
+![image](https://github.com/kamaliniaccess08/EX-No.5.1.-DESIGN-THE-3D-MODEL-AS-PROVIDED-AND-CONVERT-TO-ORTHOGRAPHIC-VIEW/blob/074af0660f21f440cf5338c30d9ceae2a641f267/Screenshot%202026-12-08%20072334.png)
 
 
 7 Use Sketch Dimension (D) to fix their positions from the drawing. Select Finish Sketch. 
 
 
-![image](
+![image](https://github.com/kamaliniaccess08/EX-No.5.1.-DESIGN-THE-3D-MODEL-AS-PROVIDED-AND-CONVERT-TO-ORTHOGRAPHIC-VIEW/blob/074af0660f21f440cf5338c30d9ceae2a641f267/Screenshot%202026-12-08%20072338.png)
 
 
 8 Choose Create → Extrude, select the plate profile and enter 15 mm. 
 
 
-![image](
+![image](https://github.com/kamaliniaccess08/EX-No.5.1.-DESIGN-THE-3D-MODEL-AS-PROVIDED-AND-CONVERT-TO-ORTHOGRAPHIC-VIEW/blob/074af0660f21f440cf5338c30d9ceae2a641f267/Screenshot%202026-12-08%20072342.png)
 
 
 9 Choose the Front (XZ) plane and sketch the tapered side profile. Make the base 120 mm wide at an angle of 120°, with a total height of 85 mm. Select Finish Sketch.
 
 
-![image](
+![image](https://github.com/kamaliniaccess08/EX-No.5.1.-DESIGN-THE-3D-MODEL-AS-PROVIDED-AND-CONVERT-TO-ORTHOGRAPHIC-VIEW/blob/074af0660f21f440cf5338c30d9ceae2a641f267/Screenshot%202026-12-08%20072346.png)
 
 
 10 Choose Create → Extrude, select the profile, set the direction to Symmetric and enter the width of about 76 mm. Set the operation to Join. 
 
 
-![image](
+![image](https://github.com/kamaliniaccess08/EX-No.5.1.-DESIGN-THE-3D-MODEL-AS-PROVIDED-AND-CONVERT-TO-ORTHOGRAPHIC-VIEW/blob/074af0660f21f440cf5338c30d9ceae2a641f267/Screenshot%202026-12-08%20072350.png
+)
 
 
 11 On the top face, draw a circle of Ø55 at the centre and extrude it up to the 85 mm height. 
@@ -56,14 +57,14 @@ shape about 120 mm long and 76 mm wide, with R12 corners at both ends.
 14 Use Create → Hole to make the 2 × Ø12 blind holes, placed 100 mm apart along the centreline.
 
 
-![image](
+![image](https://github.com/kamaliniaccess08/EX-No.5.1.-DESIGN-THE-3D-MODEL-AS-PROVIDED-AND-CONVERT-TO-ORTHOGRAPHIC-VIEW/blob/074af0660f21f440cf5338c30d9ceae2a641f267/Screenshot%202026-12-08%20072354.png)
 
 
 15 Sketch the thin rib lines on the boss and extrude them about 5 mm. 
 16 Apply the Fillet (F) feature from the Modify panel to all the marked edges with a radius of 2 mm (R2). 
 
 
-![image](
+![image](https://github.com/kamaliniaccess08/EX-No.5.1.-DESIGN-THE-3D-MODEL-AS-PROVIDED-AND-CONVERT-TO-ORTHOGRAPHIC-VIEW/blob/074af0660f21f440cf5338c30d9ceae2a641f267/Screenshot%202026-12-08%20072358.png)
 
 
 17 Finally, enter the Drawing workspace 
@@ -71,10 +72,10 @@ shape about 120 mm long and 76 mm wide, with R12 corners at both ends.
 ## OUTPUT
 
 
-![image](
+![image](https://github.com/kamaliniaccess08/EX-No.5.1.-DESIGN-THE-3D-MODEL-AS-PROVIDED-AND-CONVERT-TO-ORTHOGRAPHIC-VIEW/blob/074af0660f21f440cf5338c30d9ceae2a641f267/Screenshot%202026-12-08%20072405.png)
 
 
-![image](
+![image](https://github.com/kamaliniaccess08/EX-No.5.1.-DESIGN-THE-3D-MODEL-AS-PROVIDED-AND-CONVERT-TO-ORTHOGRAPHIC-VIEW/blob/074af0660f21f440cf5338c30d9ceae2a641f267/Screenshot%202026-12-08%20072414.png)
 
 ## RESULT:
 Thus, the given 3D model is converted into orthographic view.
